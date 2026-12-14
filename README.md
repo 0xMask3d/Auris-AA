@@ -1,3 +1,29 @@
+<!-- AURIS-AA-START -->
+# Auris AA
+
+**[Download Latest APK](https://github.com/0xMask3d/Auris-AA/releases/latest)**
+
+An Android Auto focused fork of [OreoMuncher45/Auris](https://github.com/OreoMuncher45/Auris) (itself a community fork of [kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord)). All upstream authorship, credits, and GPLv3 licensing are preserved.
+
+## Download
+
+Grab the newest APK from **[Latest Release](https://github.com/0xMask3d/Auris-AA/releases/latest)** (always points to the newest release).
+
+## Android Auto Additions
+
+* **Home and Spotify Tabs:** Surfaces Spotify playlists, Daylist, Made for you mixes, Jump back in recents, and Home recommendations directly inside Android Auto.
+* **Spotify First Search:** Updates Android Auto search to query Spotify first for songs, playlists, and albums with YouTube Music fallback.
+* **Side by Side Install:** Published release builds use package ID `com.ima.music` (named **IMA**) so they install alongside official Auris and Spotify.
+* **Upstream Pull Request:** Core Android Auto changes were submitted upstream in [OreoMuncher45/Auris#103](https://github.com/OreoMuncher45/Auris/pull/103).
+
+## Known Limitation
+
+* Gemini voice playback does not currently route to Auris AA on Android Auto or phone, as Gemini restricts music playback commands to official partner apps.
+<!-- AURIS-AA-END -->
+
+<details>
+<summary><strong>Original Upstream README (OreoMuncher45/Auris)</strong></summary>
+
 <div align="center">
 
 <br/>
@@ -142,3 +168,5 @@ Auris is an independent, community-driven fork. It is **not** associated with Go
 - **No media hosting.** Auris does not host, upload or store copyrighted music. It is an interface to local storage and to user-authenticated or public APIs.
 - **Fair use and API usage.** The software is provided for personal research, educational and fair-use purposes. You are responsible for complying with your local copyright law and the terms of any service you connect.
 - **No warranty.** Provided as is, without warranty of any kind. Use it at your own discretion.
+
+</details>
