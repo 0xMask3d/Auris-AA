@@ -1,13 +1,13 @@
 <!-- AURIS-AA-START -->
 # Auris AA
 
-**[Download Latest APK](https://github.com/0xMask3d/Auris-AA/releases/latest)**
+**[Download Latest APK](https://github.com/hunter-pkg/Auris-AA/releases/latest)**
 
 An Android Auto focused fork of [OreoMuncher45/Auris](https://github.com/OreoMuncher45/Auris) (itself a community fork of [kushagrasinghx/BitChord](https://github.com/kushagrasinghx/BitChord)). All upstream authorship, credits, and GPLv3 licensing are preserved.
 
 ## Download
 
-Grab the newest APK from **[Latest Release](https://github.com/0xMask3d/Auris-AA/releases/latest)** (always points to the newest release).
+Grab the newest APK from **[Latest Release](https://github.com/hunter-pkg/Auris-AA/releases/latest)** (always points to the newest release).
 
 ## Android Auto Additions
 
